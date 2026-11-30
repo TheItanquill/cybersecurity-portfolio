@@ -64,7 +64,7 @@ FIM events alone do not establish which human user or process performed an actio
 ## Selected evidence
 
 ### Wazuh dashboard
-![Wazuh dashboard](01-IMG_2341.png)
+![Wazuh dashboard](Screenshot/01-IMG_2341.png)
 
 ### Ubuntu agent and file test
 ![Agent connection and file creation](06-IMG_2346.png)
