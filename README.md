@@ -82,9 +82,9 @@ FIM events alone do not establish which human user or process performed an actio
 ![File Added event results](18-IMG_2358.png)
 
 ## Repository contents
-- `Screenshots/` — 20 screenshots captured during the lab.
-- `Reports/Wazuh_FIM_Investigation_Report_with_Evidence.docx` — detailed investigation report with embedded screenshots.
-- `Reports/Original_Project_Readme.docx` — original README draft.
+- `README.md` — project overview, methodology, findings, and evidence.
+- `01-IMG_2341.png` to `20-IMG_2360.png` — 20 screenshots captured during the lab.
+- `Wazuh_FIM_Investigation_Report_with_Evidence.pdf` — detailed investigation report with supporting evidence.
 
 ## Skills demonstrated
 - Security Information and Event Management (SIEM)
