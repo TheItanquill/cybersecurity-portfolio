@@ -67,19 +67,19 @@ FIM events alone do not establish which human user or process performed an actio
 ![Wazuh dashboard](Screenshot/01-IMG_2341.png)
 
 ### Ubuntu agent and file test
-![Agent connection and file creation](06-IMG_2346.png)
+![Agent connection and file creation](Screenshot/06-IMG_2346.png)
 
 ### FIM event search
-![FIM event search](08-IMG_2348.png)
+![FIM event search](Screenshot/08-IMG_2348.png)
 
 ### Integrity event details
-![Integrity event details](09-IMG_2349.png)
+![Integrity event details](Screenshot/09-IMG_2349.png)
 
 ### File deletion
-![File deletion confirmation](13-IMG_2353.png)
+![File deletion confirmation](Screenshot/13-IMG_2353.png)
 
 ### File Added event
-![File Added event results](18-IMG_2358.png)
+![File Added event results](Screenshot/18-IMG_2358.png)
 
 ## Repository contents
 - `README.md` — project overview, methodology, findings, and evidence.
