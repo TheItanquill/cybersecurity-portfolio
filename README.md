@@ -1,9 +1,29 @@
 # Ubuntu File Integrity Monitoring (FIM) with Wazuh
 
-**Portfolio project | Simulated Junior SOC Analyst investigation**
+
 
 ## Project overview
-This project demonstrates the use of Wazuh to monitor file-integrity changes on an Ubuntu Linux endpoint in a controlled virtual lab. The exercise validates File Integrity Monitoring (FIM), examines detected file changes, and documents a SOC triage assessment based on the available evidence.
+# Project 01: File Integrity Monitoring and Security Event Investigation Using Wazuh
+
+**Role:** Junior SOC Analyst (Simulated)  
+**Category:** Security Operations / Blue Team  
+**Tools:** Wazuh SIEM, Ubuntu Linux, Oracle VirtualBox
+
+## Project Overview
+
+This project demonstrates a simulated Security Operations Centre (SOC) investigation involving unexpected file changes on an Ubuntu Linux endpoint.
+
+Using Wazuh File Integrity Monitoring (FIM), I monitored a test file, generated controlled file creation, modification, and deletion events, and analysed the resulting security alerts.
+
+The investigation involved reviewing event details, identifying file integrity changes, interpreting security evidence, and determining whether the observed activity was expected or suspicious.
+
+**Key Skills Demonstrated:**
+- Security event monitoring and investigation
+- File Integrity Monitoring (FIM)
+- Linux command-line operations
+- SIEM alert analysis
+- Basic security event triage
+- Incident documentation and reporting
 
 ## Objectives
 - Configure and validate Wazuh monitoring on an Ubuntu endpoint.
