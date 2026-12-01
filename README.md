@@ -1,8 +1,5 @@
-# Ubuntu File Integrity Monitoring (FIM) with Wazuh
 
 
-
-## Project overview
 # Project 01: File Integrity Monitoring and Security Event Investigation Using Wazuh
 
 **Role:** Junior SOC Analyst (Simulated)  
